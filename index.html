@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cute Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+
+    <!-- Decorative Images -->
+    <img src="image/flowers.png" class="flower">
+    <img src="image/bow.webp" class="bow">
+    <img src="image/heart.webp" class="heart">
+
+    <!-- Title -->
+    <div class="title-bar">
+        <span class="title-text">CALCULATOR</span>
+        <span class="close-btn">✕</span>
+    </div>
+
+    <!-- Display -->
+    <div class="display-box">
+        <input type="text" id="display" readonly>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button class="btn">1</button>
+        <button class="btn">2</button>
+        <button class="btn">3</button>
+        <button class="btn operator">+</button>
+
+        <button class="btn">4</button>
+        <button class="btn">5</button>
+        <button class="btn">6</button>
+        <button class="btn operator">-</button>
+
+        <button class="btn">7</button>
+        <button class="btn">8</button>
+        <button class="btn">9</button>
+        <button class="btn operator">*</button>
+
+        <button class="result-btn">RESULT</button>
+        <button class="btn">0</button>
+        <button class="btn operator">/</button>
+    </div>
+
+</div>
+
+<audio id="clickSound" src="sound/universfield-bubble-pop-04-323580.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
